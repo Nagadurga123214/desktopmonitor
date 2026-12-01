@@ -1,0 +1,33 @@
+2026-11-26 12:52:19,481 WARNING Heartbeat / usage sync failed: 400 Client Error: Bad Request for url: https://nsbrtjeikndjtcdvpwpb.supabase.co/rest/v1/profiles?select=account_status%2Cis_active&id=eq.4587a33f-4b76-4baa-8eed-ecfcb205a0a3&limit=1
+2026-11-26 12:52:49,066 WARNING Heartbeat / usage sync failed: 400 Client Error: Bad Request for url: https://nsbrtjeikndjtcdvpwpb.supabase.co/rest/v1/profiles?select=account_status%2Cis_active&id=eq.4587a33f-4b76-4baa-8eed-ecfcb205a0a3&limit=1
+2026-11-26 12:53:19,010 WARNING Heartbeat / usage sync failed: 400 Client Error: Bad Request for url: https://nsbrtjeikndjtcdvpwpb.supabase.co/rest/v1/profiles?select=account_status%2Cis_active&id=eq.4587a33f-4b76-4baa-8eed-ecfcb205a0a3&limit=1
+2026-11-26 12:53:48,888 WARNING Heartbeat / usage sync failed: 400 Client Error: Bad Request for url: https://nsbrtjeikndjtcdvpwpb.supabase.co/rest/v1/profiles?select=account_status%2Cis_active&id=eq.4587a33f-4b76-4baa-8eed-ecfcb205a0a3&limit=1
+2026-11-26 12:54:19,530 WARNING Heartbeat / usage sync failed: 400 Client Error: Bad Request for url: https://nsbrtjeikndjtcdvpwpb.supabase.co/rest/v1/profiles?select=account_status%2Cis_active&id=eq.4587a33f-4b76-4baa-8eed-ecfcb205a0a3&limit=1
+2026-11-26 12:54:37,480 INFO Stopped.
+2026-11-26 12:54:45,110 INFO Using Supabase project: https://qtihjwqcraymlnetaiqn.supabase.co
+2026-11-26 12:54:58,932 INFO Signed in.
+2026-11-26 12:54:58,932 INFO Agent running (idle + app/website tracking). Ctrl+C to stop.
+2026-11-26 12:55:00,594 INFO No shift in 'working' status - nothing to report.
+2026-11-26 12:55:29,659 INFO No shift in 'working' status - nothing to report.
+2026-11-26 12:55:43,471 INFO Stopped.
+2026-11-26 13:05:42,409 INFO Using Supabase project: https://qtihjwqcraymlnetaiqn.supabase.co
+2026-11-26 13:05:43,395 INFO Resumed saved session.
+2026-11-26 13:05:43,396 INFO Agent running (idle + app/website tracking). Ctrl+C to stop.
+2026-11-26 13:05:44,603 INFO idle=0s -> {'status': 'reported_active', 'session_id': '8133cc23-caef-4ea9-aeea-f6641afd55b1', 'accumulated_idle_seconds': 0}
+2026-11-26 13:05:44,604 INFO app=VS Code domain=- (buffered=1)
+2026-11-26 13:06:14,642 INFO idle=0s -> {'status': 'reported_active', 'session_id': '8133cc23-caef-4ea9-aeea-f6641afd55b1', 'accumulated_idle_seconds': 0}
+2026-11-26 13:06:14,676 INFO Could not import comtypes.gen._944DE083_8FB8_45CF_BCB7_C477ACB2F897_0_1_0: No module named 'comtypes.gen._944DE083_8FB8_45CF_BCB7_C477ACB2F897_0_1_0'
+2026-11-26 13:06:14,730 INFO # Generating comtypes.gen._944DE083_8FB8_45CF_BCB7_C477ACB2F897_0_1_0
+2026-11-26 13:06:14,969 INFO # Generating comtypes.gen.UIAutomationClient
+2026-11-26 13:06:14,980 INFO Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-11-26 13:06:14,983 INFO # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-11-26 13:06:15,021 INFO # Generating comtypes.gen.stdole
+2026-11-26 13:06:17,228 INFO app=Google Chrome domain=claude.ai (buffered=2)
+2026-11-26 13:06:32,320 WARNING Heartbeat / usage sync failed: HTTPSConnectionPool(host='qtihjwqcraymlnetaiqn.supabase.co', port=443): Read timed out. (read timeout=15)
+2026-11-26 13:06:44,816 INFO idle=24s -> {'status': 'reported_active', 'session_id': '8133cc23-caef-4ea9-aeea-f6641afd55b1', 'accumulated_idle_seconds': 0}
+2026-11-26 13:06:44,817 INFO app=VS Code domain=- (buffered=3)
+2026-11-26 13:06:45,001 INFO Uploaded 3 app_usage record(s).
+2026-11-26 13:07:14,327 INFO idle=0s -> {'status': 'reported_active', 'session_id': '8133cc23-caef-4ea9-aeea-f6641afd55b1', 'accumulated_idle_seconds': 0}
+2026-11-26 13:07:14,327 INFO app=VS Code domain=- (buffered=1)
+2026-11-26 13:07:41,141 INFO Stopped.
+2026-11-26 15:46:35,770 INFO Using Supabase project: https://qtihjwqcraymlnetaiqn.supabase.co
