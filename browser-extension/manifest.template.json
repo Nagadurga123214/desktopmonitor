@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Time Doctor Website Tracker",
+  "version": "1.0.0",
+  "description": "Domain-only website visit tracking for Time Doctor (Chrome & Microsoft Edge). Never captures paths, queries, passwords, or form data.",
+  "permissions": [
+    "tabs",
+    "idle",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": "__HOST_PERMISSIONS__",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Time Doctor Website Tracker"
+  },
+  "content_scripts": [
+    {
+      "matches": "__PORTAL_MATCHES__",
+      "js": ["content-sync.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

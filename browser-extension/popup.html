@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Time Doctor Website Tracker</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 14px;
+      width: 300px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #07181f;
+      color: #e6f2f5;
+      font-size: 12px;
+    }
+    h1 { font-size: 14px; margin: 0 0 6px; color: #5eead4; }
+    .card { background: #0d2630; border: 1px solid #1b3d4a; border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+    .row { display: flex; justify-content: space-between; margin: 4px 0; }
+    .muted { color: #8fb1bc; }
+    input { width: 100%; box-sizing: border-box; padding: 7px; margin: 4px 0 8px; border-radius: 6px; border: 1px solid #254d5c; background: #07181f; color: #e6f2f5; }
+    button { width: 100%; padding: 8px; border-radius: 8px; border: 0; background: #14b8a6; color: #042026; font-weight: 700; cursor: pointer; margin-top: 4px; }
+    button.secondary { background: #163744; color: #e6f2f5; }
+    .err { color: #fca5a5; margin-top: 6px; font-size: 11px; }
+    .ok { color: #86efac; margin-top: 6px; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <h1>Time Doctor Website Tracker</h1>
+  <div class="card">
+    <div class="row"><span class="muted">Auth Status</span><strong id="authState">Checking...</strong></div>
+    <div class="row"><span class="muted">Browser</span><span id="browserName">-</span></div>
+    <div class="row"><span class="muted">Active Domain</span><span id="activeDomain">-</span></div>
+    <div class="row"><span class="muted">Queued Visits</span><span id="queueCount">0</span></div>
+    <div class="row"><span class="muted">Last Sync</span><span id="lastSync">Never</span></div>
+    <div id="syncMsg" class="err"></div>
+  </div>
+
+  <div id="loginBox" class="card" style="display:none;">
+    <label for="apiUrl">API Server URL</label>
+    <input id="apiUrl" type="url" placeholder="https://api.your-domain.com" />
+    <label for="identifier">Employee Email or Code</label>
+    <input id="identifier" type="text" placeholder="emp@technomold.com" />
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Password" />
+    <button id="loginBtn" type="button">Sign In to FastAPI</button>
+    <div id="loginErr" class="err"></div>
+  </div>
+
+  <div id="actionsBox" style="display:none;">
+    <button id="flushBtn" type="button">Sync Now</button>
+    <button id="logoutBtn" type="button" class="secondary">Sign Out Extension</button>
+  </div>
+
+  <p class="muted" style="font-size:10px; line-height:1.4; margin-top:10px;">
+    Privacy: Records domain names &amp; visit durations only while your shift is active. Never collects URL paths, queries, form values, or keystrokes.
+  </p>
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

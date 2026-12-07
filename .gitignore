@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+venv/
+venv*/
+.venv/
+
+# Python caches & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Frontend / Electron build & caches
+dist/
+build/
+.vite/
+
+# Logs & local runtime data
+*.log
+backend/storage/screenshots/
+backend/storage/avatars/
+backend/storage/preferences/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
