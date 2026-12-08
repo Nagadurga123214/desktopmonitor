@@ -62,7 +62,7 @@ Open **Command Prompt** or **PowerShell** in the project root folder, then run t
    ```json
    {
      "identifier": "admin@technomold.com",
-     "password": "Admin@123"
+     "password": "Admin@@346123"
    }
    ```
    Copy the `access_token` value from the response.
