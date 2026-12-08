@@ -11,7 +11,7 @@ from pathlib import Path
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
-BACKEND_DIR = Path(__file__).resolve().parent
+BACKEND_DIR = Path(__file__).resolve().parent.parent
 if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
@@ -20,7 +20,7 @@ from app.deps import get_db
 from app.main import app
 from app.models import AuditLog, Role, User
 from app.security import create_access_token, hash_password
-from bootstrap_super_admin import (
+from scripts.bootstrap_super_admin import (
     BootstrapError,
     bootstrap_super_admin_account,
     inspect_super_admin_state,

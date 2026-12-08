@@ -22,6 +22,7 @@ build/
 
 # Logs & local runtime data
 *.log
+backups/*.sql
 backend/storage/screenshots/
 backend/storage/avatars/
 backend/storage/preferences/

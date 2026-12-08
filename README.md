@@ -68,7 +68,7 @@ desktopmonitor/
 │   │   ├── routers/
 │   │   ├── services/
 │   │   ├── models.py
-│   │   ├── schemas.py
+│   │   ├── schemas*.py
 │   │   ├── config.py
 │   │   ├── database.py
 │   │   ├── deps.py
@@ -76,15 +76,22 @@ desktopmonitor/
 │   │   ├── seed.py
 │   │   └── main.py
 │   │
+│   ├── scripts/
+│   ├── tests/
 │   ├── storage/
 │   ├── requirements.txt
 │   ├── .env.example
 │   └── README.md
 │
 ├── frontend/
+│   ├── public/
 │   ├── src/
+│   │   ├── assets/
 │   │   ├── components/
-│   │   ├── contexts/
+│   │   ├── context/
+│   │   ├── data/
+│   │   ├── hooks/
+│   │   ├── layouts/
 │   │   ├── lib/
 │   │   ├── pages/
 │   │   ├── routes/
@@ -98,7 +105,7 @@ desktopmonitor/
 │   ├── agent.py
 │   ├── agent_dist_reference.py
 │   ├── requirements.txt
-│   └── tests
+│   └── test_agent_attendance.py
 │
 ├── browser-extension/
 │   ├── background.js
@@ -115,9 +122,12 @@ desktopmonitor/
 ├── database/
 │   ├── 20261201_recheckin_approval.sql
 │   ├── 20261203_admin_dashboard_modules.sql
+│   ├── 20261203_multi_tenant_technomold.sql
 │   └── legacy_sql_reference/
 │
 ├── docs/
+│   ├── architecture/
+│   └── reports/
 │
 ├── README.md
 └── .gitignore

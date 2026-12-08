@@ -1,9 +1,9 @@
 """Secure one-time CLI bootstrap utility for creating the initial Super Administrator account.
 
 Usage examples:
-    python bootstrap_super_admin.py --check-only
-    python bootstrap_super_admin.py --email owner@company.com --full-name "Platform Owner"
-    python bootstrap_super_admin.py --email owner@company.com --full-name "Platform Owner" --password-env SUPER_ADMIN_PASSWORD
+    python scripts/bootstrap_super_admin.py --check-only
+    python scripts/bootstrap_super_admin.py --email owner@company.com --full-name "Platform Owner"
+    python scripts/bootstrap_super_admin.py --email owner@company.com --full-name "Platform Owner" --password-env SUPER_ADMIN_PASSWORD
 
 Security properties:
 - Never stores or hardcodes default passwords or bootstrap tokens.
@@ -22,10 +22,15 @@ import os
 import re
 import sys
 import uuid
+from pathlib import Path
 from typing import Optional
 
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
+
+BACKEND_DIR = Path(__file__).resolve().parent.parent
+if str(BACKEND_DIR) not in sys.path:
+    sys.path.insert(0, str(BACKEND_DIR))
 
 from app.database import SessionLocal
 from app.models import Shift, User
